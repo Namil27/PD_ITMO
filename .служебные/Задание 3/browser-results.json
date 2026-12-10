@@ -1,0 +1,73 @@
+[
+  {
+    "url": "https://namil27.github.io/style-guide-project/",
+    "status": 200,
+    "h1": [
+      "Стайлгайд учебной технической документации"
+    ],
+    "overflow": false
+  },
+  {
+    "url": "https://namil27.github.io/style-guide-project/accessibility/",
+    "status": 200,
+    "h1": [
+      "Доступность текста"
+    ],
+    "overflow": false
+  },
+  {
+    "url": "https://namil27.github.io/style-guide-project/examples/project-readme/",
+    "status": 200,
+    "h1": [
+      "README проекта стайлгайда"
+    ],
+    "overflow": false
+  },
+  {
+    "url": "https://namil27.github.io/style-guide-project/examples/local-build/",
+    "status": 200,
+    "h1": [
+      "Собрать сайт локально"
+    ],
+    "overflow": false
+  },
+  {
+    "narrowOverflow": false
+  },
+  {
+    "keyboard": [
+      {
+        "tag": "A",
+        "text": "Стайлгайд учебной документации"
+      },
+      {
+        "tag": "BUTTON",
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "text": ""
+      },
+      {
+        "tag": "CODE",
+        "text": "![Изменение проходит проверки, затем публикуется на GitHub P"
+      },
+      {
+        "tag": "A",
+        "text": "Инструкция локальной сборки"
+      },
+      {
+        "tag": "A",
+        "text": "MkDocs"
+      },
+      {
+        "tag": "BODY",
+        "text": "Стайлгайд учебной документации\n                \n            "
+      },
+      {
+        "tag": "A",
+        "text": "Стайлгайд учебной документации"
+      }
+    ]
+  }
+]

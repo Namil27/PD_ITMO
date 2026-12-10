@@ -1,0 +1,24 @@
+Задание 3 — готовые материалы
+
+Отчёт/ — отчёт в DOCX и PDF (16 страниц).
+style-guide-project/ — исходники сайта и локальный Git-репозиторий.
+style-guide-project.zip — исходники для передачи без зависимостей и временных файлов.
+
+Сайт: https://namil27.github.io/style-guide-project/
+Репозиторий: https://github.com/Namil27/style-guide-project
+Собственный PR: https://github.com/Namil27/style-guide-project/pull/1
+Успешные проверки и публикация: https://github.com/Namil27/style-guide-project/actions/runs/48647652213
+
+Раздел доступности добавлен отдельной веткой. Замечания самостоятельной проверки
+зафиксированы в PR, исправлены вторым коммитом; PR объединён после успешного CI.
+Самопроверка вместо входящего ревью выполнена по разрешению преподавателя.
+Чужой PR уже был объединён; комментарии опубликованы после слияния.
+
+Комментарии к чужому PR:
+https://github.com/ZZISST/style-guide-project/pull/2#discussion_r4879156055
+https://github.com/ZZISST/style-guide-project/pull/2#discussion_r4879156313
+https://github.com/ZZISST/style-guide-project/pull/2#discussion_r4879156584
+
+Проверено: 14 Markdown-файлов без замечаний; строгая сборка успешна;
+GitHub Actions check и deploy успешны. Главная, доступность и два примера
+открываются с HTTP 200. Вариант инструкции для Windows отдельно не запускался.

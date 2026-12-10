@@ -1,0 +1,492 @@
+check	Set up job	﻿2026-12-10T21:06:58.8993658Z Current runner version: '2.338.2'
+check	Set up job	2026-12-10T21:06:58.9028423Z ##[group]Runner Image Provisioner
+check	Set up job	2026-12-10T21:06:58.9029815Z Hosted Compute Agent
+check	Set up job	2026-12-10T21:06:58.9030806Z Version: 20261111.635
+check	Set up job	2026-12-10T21:06:58.9031668Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+check	Set up job	2026-12-10T21:06:58.9032816Z Build Date: 2026-11-11T01:49:01Z
+check	Set up job	2026-12-10T21:06:58.9033719Z Worker ID: {10499038-4cab-420e-b5d1-c735bce7a23f}
+check	Set up job	2026-12-10T21:06:58.9034746Z Region: eastus2
+check	Set up job	2026-12-10T21:06:58.9035515Z Cloud: Azure
+check	Set up job	2026-12-10T21:06:58.9036264Z ##[endgroup]
+check	Set up job	2026-12-10T21:06:58.9038975Z ##[group]Operating System
+check	Set up job	2026-12-10T21:06:58.9040179Z Ubuntu
+check	Set up job	2026-12-10T21:06:58.9040912Z 26.04.1
+check	Set up job	2026-12-10T21:06:58.9041645Z LTS
+check	Set up job	2026-12-10T21:06:58.9042505Z ##[endgroup]
+check	Set up job	2026-12-10T21:06:58.9043338Z ##[group]Runner Image
+check	Set up job	2026-12-10T21:06:58.9044272Z Image: ubuntu-26.04
+check	Set up job	2026-12-10T21:06:58.9045100Z Version: 20261129.15.1
+check	Set up job	2026-12-10T21:06:58.9046544Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+check	Set up job	2026-12-10T21:06:58.9049089Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+check	Set up job	2026-12-10T21:06:58.9050740Z ##[endgroup]
+check	Set up job	2026-12-10T21:06:58.9052266Z ##[group]GITHUB_TOKEN Permissions
+check	Set up job	2026-12-10T21:06:58.9055471Z Contents: read
+check	Set up job	2026-12-10T21:06:58.9056282Z Metadata: read
+check	Set up job	2026-12-10T21:06:58.9057139Z ##[endgroup]
+check	Set up job	2026-12-10T21:06:58.9060080Z Secret source: Actions
+check	Set up job	2026-12-10T21:06:58.9061534Z Cache mode: write
+check	Set up job	2026-12-10T21:06:58.9062529Z Prepare workflow directory
+check	Set up job	2026-12-10T21:06:58.9536219Z Prepare all required actions
+check	Set up job	2026-12-10T21:06:58.9634001Z Getting action download info
+check	Set up job	2026-12-10T21:06:59.2726974Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+check	Set up job	2026-12-10T21:06:59.3541448Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+check	Set up job	2026-12-10T21:06:59.4298542Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+check	Set up job	2026-12-10T21:06:59.5287569Z Download action repository 'actions/upload-pages-artifact@v3' (SHA:56afc609e74202658d3ffba0e8f6dda462b719fa)
+check	Set up job	2026-12-10T21:06:59.7384307Z Getting action download info
+check	Set up job	2026-12-10T21:06:59.9282348Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+check	Set up job	2026-12-10T21:07:00.0464201Z Complete job name: check
+check	Run actions/checkout@v4	﻿2026-12-10T21:07:00.1321952Z ##[group]Run actions/checkout@v4
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1322773Z with:
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1323424Z   repository: Namil27/style-guide-project
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1327188Z   token: ***
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1327750Z   ssh-strict: true
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1328258Z   ssh-user: git
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1328751Z   persist-credentials: true
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1329359Z   clean: true
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1330071Z   sparse-checkout-cone-mode: true
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1330672Z   fetch-depth: 1
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1331181Z   fetch-tags: false
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1331690Z   show-progress: true
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1332272Z   lfs: false
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1332744Z   submodules: false
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1333288Z   set-safe-directory: true
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1333870Z   allow-unsafe-pr-checkout: false
+check	Run actions/checkout@v4	2026-12-10T21:07:00.1334620Z ##[endgroup]
+check	Run actions/checkout@v4	2026-12-10T21:07:00.3988898Z Syncing repository: Namil27/style-guide-project
+check	Run actions/checkout@v4	2026-12-10T21:07:00.3994490Z ##[group]Getting Git version info
+check	Run actions/checkout@v4	2026-12-10T21:07:00.3996448Z Working directory is '/home/runner/work/style-guide-project/style-guide-project'
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4000096Z [command]/usr/bin/git version
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4001553Z git version 2.56.1
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4020729Z ##[endgroup]
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4035196Z Temporarily overriding HOME='/home/runner/work/_temp/b536f41f-0e21-4e1b-83fe-6052467603f9' before making global git config changes
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4040788Z Adding repository directory to the temporary git global config as a safe directory
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4044539Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/style-guide-project/style-guide-project
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4107115Z Deleting the contents of '/home/runner/work/style-guide-project/style-guide-project'
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4111537Z ##[group]Initializing the repository
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4115433Z [command]/usr/bin/git init /home/runner/work/style-guide-project/style-guide-project
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4313218Z hint: Using 'master' as the name for the initial branch. This default branch name
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4315701Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4317832Z hint: to use in all of your new repositories, which will suppress this warning,
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4319936Z hint: call:
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4320916Z hint:
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4322073Z hint: 	git config --global init.defaultBranch <name>
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4323599Z hint:
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4324985Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4327345Z hint: 'development'. The just-created branch can be renamed via this command:
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4329177Z hint:
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4330404Z hint: 	git branch -m <name>
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4331530Z hint:
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4333094Z hint: Disable this message with "git config set advice.defaultBranchName false"
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4358140Z Initialized empty Git repository in /home/runner/work/style-guide-project/style-guide-project/.git/
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4372123Z [command]/usr/bin/git remote add origin https://github.com/Namil27/style-guide-project
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4435306Z ##[endgroup]
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4437515Z ##[group]Disabling automatic garbage collection
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4439385Z [command]/usr/bin/git config --local gc.auto 0
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4479103Z ##[endgroup]
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4481395Z ##[group]Setting up auth
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4486811Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4535046Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+check	Run actions/checkout@v4	2026-12-10T21:07:00.4994846Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+check	Run actions/checkout@v4	2026-12-10T21:07:00.5030638Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+check	Run actions/checkout@v4	2026-12-10T21:07:00.5261459Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+check	Run actions/checkout@v4	2026-12-10T21:07:00.5292494Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+check	Run actions/checkout@v4	2026-12-10T21:07:00.5515789Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+check	Run actions/checkout@v4	2026-12-10T21:07:00.5558801Z ##[endgroup]
+check	Run actions/checkout@v4	2026-12-10T21:07:00.5561539Z ##[group]Fetching the repository
+check	Run actions/checkout@v4	2026-12-10T21:07:00.5569523Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9bb25d22eac72ecb4a40bd6991347960d487393b:refs/remotes/origin/main
+check	Run actions/checkout@v4	2026-12-10T21:07:00.7699949Z From https://github.com/Namil27/style-guide-project
+check	Run actions/checkout@v4	2026-12-10T21:07:00.7702051Z  * [new ref]         9bb25d22eac72ecb4a40bd6991347960d487393b -> origin/main
+check	Run actions/checkout@v4	2026-12-10T21:07:00.7713926Z ##[endgroup]
+check	Run actions/checkout@v4	2026-12-10T21:07:00.7716444Z ##[group]Determining the checkout info
+check	Run actions/checkout@v4	2026-12-10T21:07:00.7718613Z ##[endgroup]
+check	Run actions/checkout@v4	2026-12-10T21:07:00.7720160Z [command]/usr/bin/git sparse-checkout disable
+check	Run actions/checkout@v4	2026-12-10T21:07:00.7771886Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+check	Run actions/checkout@v4	2026-12-10T21:07:00.7804752Z ##[group]Checking out the ref
+check	Run actions/checkout@v4	2026-12-10T21:07:00.7806938Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+check	Run actions/checkout@v4	2026-12-10T21:07:00.7884902Z Switched to a new branch 'main'
+check	Run actions/checkout@v4	2026-12-10T21:07:00.7890284Z branch 'main' set up to track 'origin/main'.
+check	Run actions/checkout@v4	2026-12-10T21:07:00.7895642Z ##[endgroup]
+check	Run actions/checkout@v4	2026-12-10T21:07:00.7934237Z [command]/usr/bin/git log -1 --format=%H
+check	Run actions/checkout@v4	2026-12-10T21:07:00.7954667Z 9bb25d22eac72ecb4a40bd6991347960d487393b
+check	Run actions/setup-python@v5	﻿2026-12-10T21:07:00.8296496Z ##[group]Run actions/setup-python@v5
+check	Run actions/setup-python@v5	2026-12-10T21:07:00.8297591Z with:
+check	Run actions/setup-python@v5	2026-12-10T21:07:00.8298468Z   python-version: 3.12
+check	Run actions/setup-python@v5	2026-12-10T21:07:00.8299374Z   check-latest: false
+check	Run actions/setup-python@v5	2026-12-10T21:07:00.8303184Z   token: ***
+check	Run actions/setup-python@v5	2026-12-10T21:07:00.8304100Z   update-environment: true
+check	Run actions/setup-python@v5	2026-12-10T21:07:00.8305090Z   allow-prereleases: false
+check	Run actions/setup-python@v5	2026-12-10T21:07:00.8306020Z   freethreaded: false
+check	Run actions/setup-python@v5	2026-12-10T21:07:00.8306890Z ##[endgroup]
+check	Run actions/setup-python@v5	2026-12-10T21:07:00.9760130Z ##[group]Installed versions
+check	Run actions/setup-python@v5	2026-12-10T21:07:00.9890931Z (node:2390) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+check	Run actions/setup-python@v5	2026-12-10T21:07:00.9893278Z (Use `node --trace-deprecation ...` to show where the warning was created)
+check	Run actions/setup-python@v5	2026-12-10T21:07:00.9894654Z Successfully set up CPython (3.12.16)
+check	Run actions/setup-python@v5	2026-12-10T21:07:00.9896907Z ##[endgroup]
+check	Run actions/setup-node@v4	﻿2026-12-10T21:07:01.0137704Z ##[group]Run actions/setup-node@v4
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.0138716Z with:
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.0139698Z   node-version: 22
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.0140763Z   cache: npm
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.0141656Z   always-auth: false
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.0142533Z   check-latest: false
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.0145957Z   token: ***
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.0146860Z env:
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.0147817Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.0149093Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.0150559Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.0151695Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.0152871Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.0154014Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.0155145Z ##[endgroup]
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.1685466Z Found in cache @ /opt/hostedtoolcache/node/22.23.5/x64
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.1688120Z (node:2400) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.1690697Z (Use `node --trace-deprecation ...` to show where the warning was created)
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.1693428Z ##[group]Environment details
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.5720757Z node: v22.23.5
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.5723073Z npm: 10.9.9
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.5724380Z yarn: 1.22.22
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.5726813Z ##[endgroup]
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.5742146Z [command]/opt/hostedtoolcache/node/22.23.5/x64/bin/npm config get cache
+check	Run actions/setup-node@v4	2026-12-10T21:07:01.7642969Z /home/runner/.npm
+check	Run actions/setup-node@v4	2026-12-10T21:07:02.0077816Z Cache hit for: node-cache-Linux-x64-npm-77b3e9b67a34e4524e1ec1b8605b80f89477c64cef0423f65841c20734d92931
+check	Run actions/setup-node@v4	2026-12-10T21:07:02.0183593Z (node:2400) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+check	Run actions/setup-node@v4	2026-12-10T21:07:02.1895470Z Received 3958639 of 3958639 (100.0%), 32.8 MBs/sec
+check	Run actions/setup-node@v4	2026-12-10T21:07:02.1896356Z Cache Size: ~4 MB (3958639 B)
+check	Run actions/setup-node@v4	2026-12-10T21:07:02.1919798Z [command]/usr/bin/tar -xf /home/runner/work/_temp/4b87037b-95fb-4487-8d8b-050529d5d89a/cache.tzst -P -C /home/runner/work/style-guide-project/style-guide-project --use-compress-program unzstd
+check	Run actions/setup-node@v4	2026-12-10T21:07:02.2098335Z Cache restored successfully
+check	Run actions/setup-node@v4	2026-12-10T21:07:02.2104089Z Cache restored from key: node-cache-Linux-x64-npm-77b3e9b67a34e4524e1ec1b8605b80f89477c64cef0423f65841c20734d92931
+check	Run python -m pip install -r requirements.txt	﻿2026-12-10T21:07:02.2260565Z ##[group]Run python -m pip install -r requirements.txt
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:02.2261212Z ^[[36;1mpython -m pip install -r requirements.txt^[[0m
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:02.2300970Z shell: /usr/bin/bash -e {0}
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:02.2301506Z env:
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:02.2301971Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:02.2302518Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:02.2303364Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:02.2303858Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:02.2304374Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:02.2304888Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:02.2305354Z ##[endgroup]
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.1031614Z Collecting mkdocs==1.6.1 (from -r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.1701576Z   Downloading mkdocs-1.6.1-py3-none-any.whl.metadata (6.0 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.1938195Z Collecting click>=7.0 (from mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.2074178Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.2225435Z Collecting ghp-import>=1.0 (from mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.2358662Z   Downloading ghp_import-2.1.0-py3-none-any.whl.metadata (7.2 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.2566792Z Collecting jinja2>=2.11.1 (from mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.2700877Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.2909143Z Collecting markdown>=3.3.6 (from mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.3043905Z   Downloading markdown-3.11.4-py3-none-any.whl.metadata (5.1 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.3625101Z Collecting markupsafe>=2.0.1 (from mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.3763850Z   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.3914757Z Collecting mergedeep>=1.3.4 (from mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.4048127Z   Downloading mergedeep-1.3.4-py3-none-any.whl.metadata (4.3 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.4194684Z Collecting mkdocs-get-deps>=0.2.0 (from mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.4327771Z   Downloading mkdocs_get_deps-0.2.2-py3-none-any.whl.metadata (4.0 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.4513539Z Collecting packaging>=20.5 (from mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.4645484Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.4800959Z Collecting pathspec>=0.11.1 (from mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.4935455Z   Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.5391039Z Collecting pyyaml-env-tag>=0.1 (from mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.5672102Z   Downloading pyyaml_env_tag-1.1-py3-none-any.whl.metadata (5.5 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.6039440Z Collecting pyyaml>=5.1 (from mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.6183079Z   Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.6634807Z Collecting watchdog>=2.0 (from mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.6772452Z   Downloading watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl.metadata (69 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.7108119Z Collecting python-dateutil>=2.8.1 (from ghp-import>=1.0->mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.7242707Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.7501363Z Collecting platformdirs>=2.2.0 (from mkdocs-get-deps>=0.2.0->mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.7640146Z   Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.7827635Z Collecting tzdata (from python-dateutil>=2.8.1->ghp-import>=1.0->mkdocs==1.6.1->-r requirements.txt (line 1))
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.7961247Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.8155524Z Downloading mkdocs-1.6.1-py3-none-any.whl (3.9 MB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.9001553Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.9/3.9 MB 54.9 MB/s  0:00:00
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.9168423Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.9340865Z Downloading ghp_import-2.1.0-py3-none-any.whl (11 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.9514793Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.9675641Z Downloading markdown-3.11.4-py3-none-any.whl (119 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.9833943Z Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:03.9986432Z Downloading mergedeep-1.3.4-py3-none-any.whl (6.4 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.0139123Z Downloading mkdocs_get_deps-0.2.2-py3-none-any.whl (9.6 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.0298978Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.0454923Z Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.0615599Z Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.0776603Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.0946446Z Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.1044097Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 78.7 MB/s  0:00:00
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.1178415Z Downloading pyyaml_env_tag-1.1-py3-none-any.whl (4.7 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.1353267Z Downloading watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl (116 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.1516029Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.2662003Z Installing collected packages: watchdog, tzdata, pyyaml, platformdirs, pathspec, packaging, mergedeep, markupsafe, markdown, click, pyyaml-env-tag, python-dateutil, mkdocs-get-deps, jinja2, ghp-import, mkdocs
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.9671425Z 
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.9689143Z Successfully installed click-8.5.1 ghp-import-2.1.0 jinja2-3.1.6 markdown-3.11.4 markupsafe-3.0.4 mergedeep-1.3.4 mkdocs-1.6.1 mkdocs-get-deps-0.2.2 packaging-26.4 pathspec-1.1.1 platformdirs-4.14.10 python-dateutil-4.0.0 pyyaml-6.0.4 pyyaml-env-tag-1.1 tzdata-2026.6 watchdog-7.1.1
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.9697766Z 
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.9698254Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+check	Run python -m pip install -r requirements.txt	2026-12-10T21:07:04.9699016Z [notice] To update, run: pip install --upgrade pip
+check	Run npm ci	﻿2026-12-10T21:07:05.0414764Z ##[group]Run npm ci
+check	Run npm ci	2026-12-10T21:07:05.0415183Z ^[[36;1mnpm ci^[[0m
+check	Run npm ci	2026-12-10T21:07:05.0439065Z shell: /usr/bin/bash -e {0}
+check	Run npm ci	2026-12-10T21:07:05.0439509Z env:
+check	Run npm ci	2026-12-10T21:07:05.0440255Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run npm ci	2026-12-10T21:07:05.0440832Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+check	Run npm ci	2026-12-10T21:07:05.0441378Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run npm ci	2026-12-10T21:07:05.0441898Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run npm ci	2026-12-10T21:07:05.0442437Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run npm ci	2026-12-10T21:07:05.0442938Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+check	Run npm ci	2026-12-10T21:07:05.0443369Z ##[endgroup]
+check	Run npm ci	2026-12-10T21:07:07.1669321Z 
+check	Run npm ci	2026-12-10T21:07:07.1670890Z added 88 packages, and audited 89 packages in 2s
+check	Run npm ci	2026-12-10T21:07:07.1671444Z 
+check	Run npm ci	2026-12-10T21:07:07.1671822Z 58 packages are looking for funding
+check	Run npm ci	2026-12-10T21:07:07.1672234Z   run `npm fund` for details
+check	Run npm ci	2026-12-10T21:07:07.1701505Z 
+check	Run npm ci	2026-12-10T21:07:07.1702459Z 4 low severity vulnerabilities
+check	Run npm ci	2026-12-10T21:07:07.1702887Z 
+check	Run npm ci	2026-12-10T21:07:07.1703450Z To address all issues (including breaking changes), run:
+check	Run npm ci	2026-12-10T21:07:07.1704141Z   npm audit fix --force
+check	Run npm ci	2026-12-10T21:07:07.1704368Z 
+check	Run npm ci	2026-12-10T21:07:07.1704528Z Run `npm audit` for details.
+check	Run npm run lint	﻿2026-12-10T21:07:07.2487759Z ##[group]Run npm run lint
+check	Run npm run lint	2026-12-10T21:07:07.2488189Z ^[[36;1mnpm run lint^[[0m
+check	Run npm run lint	2026-12-10T21:07:07.2511289Z shell: /usr/bin/bash -e {0}
+check	Run npm run lint	2026-12-10T21:07:07.2511738Z env:
+check	Run npm run lint	2026-12-10T21:07:07.2512165Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run npm run lint	2026-12-10T21:07:07.2512716Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+check	Run npm run lint	2026-12-10T21:07:07.2513288Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run npm run lint	2026-12-10T21:07:07.2513776Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run npm run lint	2026-12-10T21:07:07.2514450Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run npm run lint	2026-12-10T21:07:07.2514936Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+check	Run npm run lint	2026-12-10T21:07:07.2515394Z ##[endgroup]
+check	Run npm run lint	2026-12-10T21:07:07.3863201Z 
+check	Run npm run lint	2026-12-10T21:07:07.3864049Z > lint
+check	Run npm run lint	2026-12-10T21:07:07.3864685Z > markdownlint-cli2
+check	Run npm run lint	2026-12-10T21:07:07.3864950Z 
+check	Run npm run lint	2026-12-10T21:07:07.6929233Z markdownlint-cli2 v0.24.2 (markdownlint v0.42.2)
+check	Run npm run lint	2026-12-10T21:07:07.6930473Z Finding: *.md docs/**/*.md .github/**/*.md
+check	Run npm run lint	2026-12-10T21:07:07.7032036Z Linting: 14 files
+check	Run npm run lint	2026-12-10T21:07:07.8181416Z Summary: 0 issues in 0 files
+check	Run python -m mkdocs build --strict	﻿2026-12-10T21:07:07.8389074Z ##[group]Run python -m mkdocs build --strict
+check	Run python -m mkdocs build --strict	2026-12-10T21:07:07.8390984Z ^[[36;1mpython -m mkdocs build --strict^[[0m
+check	Run python -m mkdocs build --strict	2026-12-10T21:07:07.8414761Z shell: /usr/bin/bash -e {0}
+check	Run python -m mkdocs build --strict	2026-12-10T21:07:07.8415174Z env:
+check	Run python -m mkdocs build --strict	2026-12-10T21:07:07.8415698Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run python -m mkdocs build --strict	2026-12-10T21:07:07.8416249Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+check	Run python -m mkdocs build --strict	2026-12-10T21:07:07.8416774Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run python -m mkdocs build --strict	2026-12-10T21:07:07.8417325Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run python -m mkdocs build --strict	2026-12-10T21:07:07.8417806Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run python -m mkdocs build --strict	2026-12-10T21:07:07.8418328Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+check	Run python -m mkdocs build --strict	2026-12-10T21:07:07.8418760Z ##[endgroup]
+check	Run python -m mkdocs build --strict	2026-12-10T21:07:08.0229289Z INFO    -  Cleaning site directory
+check	Run python -m mkdocs build --strict	2026-12-10T21:07:08.0230993Z INFO    -  Building documentation to directory: /home/runner/work/style-guide-project/style-guide-project/site
+check	Run python -m mkdocs build --strict	2026-12-10T21:07:08.1066634Z INFO    -  Documentation built in 0.08 seconds
+check	Run actions/upload-pages-artifact@v3	﻿2026-12-10T21:07:08.1499431Z ##[group]Run actions/upload-pages-artifact@v3
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1500312Z with:
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1500638Z   path: site
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1500962Z   name: github-pages
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1501333Z   retention-days: 1
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1501693Z env:
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1502099Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1502632Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1503223Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1503742Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1504355Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1505090Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1505727Z ##[endgroup]
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1578339Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run]
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1612765Z ##[group]Run echo ::group::Archive artifact
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1613364Z ^[[36;1mecho ::group::Archive artifact^[[0m
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1613811Z ^[[36;1mtar \^[[0m
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1614163Z ^[[36;1m  --dereference --hard-dereference \^[[0m
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1614562Z ^[[36;1m  --directory "$INPUT_PATH" \^[[0m
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1615004Z ^[[36;1m  -cvf "$RUNNER_TEMP/artifact.tar" \^[[0m
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1615449Z ^[[36;1m  --exclude=.git \^[[0m
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1615816Z ^[[36;1m  --exclude=.github \^[[0m
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1616151Z ^[[36;1m  .^[[0m
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1616447Z ^[[36;1mecho ::endgroup::^[[0m
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1648121Z shell: /usr/bin/sh -e {0}
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1648612Z env:
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1648995Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1649780Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1650493Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1650990Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1651566Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1652039Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1652487Z   INPUT_PATH: site
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1652990Z ##[endgroup]
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1702863Z ##[group]Archive artifact
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1714611Z ./
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1715237Z ./writing-style/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1715782Z ./writing-style/index.html
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1716318Z ./templates/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1716660Z ./templates/index.html
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1717002Z ./sitemap.xml.gz
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1717335Z ./search/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1717699Z ./search/lunr.ru.js
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1718120Z ./search/lunr.stemmer.support.js
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1734346Z ./search/search_index.json
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1734985Z ./search/main.js
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1735612Z ./search/lunr.js
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1736180Z ./search/worker.js
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1736583Z ./404.html
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1736920Z ./index.html
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1737243Z ./sitemap.xml
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1737593Z ./js/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1738031Z ./js/bootstrap.bundle.min.js.map
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1738395Z ./js/base.js
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1738782Z ./js/bootstrap.bundle.min.js
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1739142Z ./js/darkmode.js
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1739460Z ./glossary/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1740050Z ./glossary/index.html
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1740370Z ./markdown/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1740721Z ./markdown/index.html
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1741047Z ./webfonts/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1741477Z ./webfonts/fa-regular-400.woff2
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1741855Z ./webfonts/fa-solid-900.ttf
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1742240Z ./webfonts/fa-v4compatibility.ttf
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1742719Z ./webfonts/fa-v4compatibility.woff2
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1743137Z ./webfonts/fa-regular-400.ttf
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1743654Z ./webfonts/fa-brands-400.ttf
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1744023Z ./webfonts/fa-solid-900.woff2
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1744409Z ./webfonts/fa-brands-400.woff2
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1745047Z ./css/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1745344Z ./css/solid.min.css
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1745749Z ./css/bootstrap.min.css
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1746134Z ./css/brands.min.css
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1746474Z ./css/base.css
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1746810Z ./css/fontawesome.min.css
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1747193Z ./css/bootstrap.min.css.map
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1747628Z ./css/v4-font-face.min.css
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1747969Z ./img/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1748287Z ./img/grid.png
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1748648Z ./img/favicon.ico
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1749007Z ./formatting/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1749343Z ./formatting/index.html
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1749990Z ./accessibility/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1750374Z ./accessibility/index.html
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1750716Z ./spelling/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1751111Z ./spelling/index.html
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1751430Z ./sources/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1751725Z ./sources/index.html
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1752074Z ./examples/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1752454Z ./examples/local-build/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1752853Z ./examples/local-build/index.html
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1753243Z ./examples/project-readme/
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1753682Z ./examples/project-readme/index.html
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1754394Z ##[endgroup]
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1765529Z ##[end-action id=__actions_upload-pages-artifact.__run;outcome=success;conclusion=success;duration_ms=18]
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1770122Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run_2]
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1776765Z ##[end-action id=__actions_upload-pages-artifact.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1780746Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run_3]
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1786231Z ##[end-action id=__actions_upload-pages-artifact.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1788742Z ##[start-action display=Upload artifact;id=__actions_upload-pages-artifact.upload-artifact]
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1862517Z ##[group]Run actions/upload-artifact@v4
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1862913Z with:
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1863249Z   name: github-pages
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1863637Z   path: /home/runner/work/_temp/artifact.tar
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1864088Z   retention-days: 1
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1864411Z   if-no-files-found: error
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1864849Z   compression-level: 6
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1865214Z   overwrite: false
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1865598Z   include-hidden-files: false
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1865972Z env:
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1866329Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1866822Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1867420Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1867894Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1868376Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1868856Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.1869319Z ##[endgroup]
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.3557506Z (node:2518) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.3559817Z (Use `node --trace-deprecation ...` to show where the warning was created)
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.3604102Z With the provided path, there will be 1 file uploaded
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.3608755Z Artifact name is valid!
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.3609940Z Root directory input is valid!
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.6006229Z Beginning upload of artifact content to blob storage
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.7001954Z (node:2518) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.7963739Z Uploaded bytes 893379
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.8189233Z Finished uploading artifact content to blob storage!
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.8190391Z SHA256 digest of uploaded artifact zip is 728ec54f1bc8997693740000ca037ce0f352527683713e69151aa5756dbc0416
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:08.8191751Z Finalizing artifact upload
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:09.1683774Z Artifact github-pages.zip successfully finalized. Artifact ID 16456212813
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:09.1685140Z Artifact github-pages has been successfully uploaded! Final size is 893379 bytes. Artifact ID is 16456212813
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:09.1689962Z Artifact download URL: https://github.com/Namil27/style-guide-project/actions/runs/48647652213/artifacts/16456212813
+check	Run actions/upload-pages-artifact@v3	2026-12-10T21:07:09.1792819Z ##[end-action id=__actions_upload-pages-artifact.upload-artifact;outcome=success;conclusion=success;duration_ms=1000]
+check	Post Run actions/setup-node@v4	﻿2026-12-10T21:07:09.1917357Z Post job cleanup.
+check	Post Run actions/setup-node@v4	2026-12-10T21:07:09.3173710Z (node:2530) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+check	Post Run actions/setup-node@v4	2026-12-10T21:07:09.3175284Z (Use `node --trace-deprecation ...` to show where the warning was created)
+check	Post Run actions/setup-node@v4	2026-12-10T21:07:09.3177314Z Cache hit occurred on the primary key node-cache-Linux-x64-npm-77b3e9b67a34e4524e1ec1b8605b80f89477c64cef0423f65841c20734d92931, not saving cache.
+check	Post Run actions/setup-python@v5	﻿2026-12-10T21:07:09.3285549Z Post job cleanup.
+check	Post Run actions/setup-python@v5	2026-12-10T21:07:09.4535222Z (node:2538) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+check	Post Run actions/setup-python@v5	2026-12-10T21:07:09.4536622Z (Use `node --trace-deprecation ...` to show where the warning was created)
+check	Post Run actions/checkout@v4	﻿2026-12-10T21:07:09.4741635Z Post job cleanup.
+check	Post Run actions/checkout@v4	2026-12-10T21:07:09.5656645Z [command]/usr/bin/git version
+check	Post Run actions/checkout@v4	2026-12-10T21:07:09.5704290Z git version 2.56.1
+check	Post Run actions/checkout@v4	2026-12-10T21:07:09.5747060Z Temporarily overriding HOME='/home/runner/work/_temp/36b0f2e9-6ed2-4dcb-b1da-51087f0c776e' before making global git config changes
+check	Post Run actions/checkout@v4	2026-12-10T21:07:09.5748102Z Adding repository directory to the temporary git global config as a safe directory
+check	Post Run actions/checkout@v4	2026-12-10T21:07:09.5754006Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/style-guide-project/style-guide-project
+check	Post Run actions/checkout@v4	2026-12-10T21:07:09.5797651Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+check	Post Run actions/checkout@v4	2026-12-10T21:07:09.5833684Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+check	Post Run actions/checkout@v4	2026-12-10T21:07:09.6121594Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+check	Post Run actions/checkout@v4	2026-12-10T21:07:09.6143948Z http.https://github.com/.extraheader
+check	Post Run actions/checkout@v4	2026-12-10T21:07:09.6154985Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+check	Post Run actions/checkout@v4	2026-12-10T21:07:09.6194740Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+check	Post Run actions/checkout@v4	2026-12-10T21:07:09.6466300Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+check	Post Run actions/checkout@v4	2026-12-10T21:07:09.6497935Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+check	Complete job	﻿2026-12-10T21:07:09.6931198Z Cleaning up orphan processes
+check	Complete job	2026-12-10T21:07:09.7259421Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+deploy	Set up job	﻿2026-12-10T21:07:16.3507403Z Current runner version: '2.338.2'
+deploy	Set up job	2026-12-10T21:07:16.3533843Z ##[group]Runner Image Provisioner
+deploy	Set up job	2026-12-10T21:07:16.3534784Z Hosted Compute Agent
+deploy	Set up job	2026-12-10T21:07:16.3535499Z Version: 20261207.648
+deploy	Set up job	2026-12-10T21:07:16.3536144Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+deploy	Set up job	2026-12-10T21:07:16.3536953Z Build Date: 2026-12-07T12:11:09Z
+deploy	Set up job	2026-12-10T21:07:16.3537678Z Worker ID: {b9a52d7e-b42c-4fc6-a4bd-dc36d052b46f}
+deploy	Set up job	2026-12-10T21:07:16.3538395Z Region: westus2
+deploy	Set up job	2026-12-10T21:07:16.3539020Z Cloud: Azure
+deploy	Set up job	2026-12-10T21:07:16.3539558Z ##[endgroup]
+deploy	Set up job	2026-12-10T21:07:16.3541476Z ##[group]Operating System
+deploy	Set up job	2026-12-10T21:07:16.3542256Z Ubuntu
+deploy	Set up job	2026-12-10T21:07:16.3542781Z 26.04.1
+deploy	Set up job	2026-12-10T21:07:16.3543373Z LTS
+deploy	Set up job	2026-12-10T21:07:16.3543908Z ##[endgroup]
+deploy	Set up job	2026-12-10T21:07:16.3544492Z ##[group]Runner Image
+deploy	Set up job	2026-12-10T21:07:16.3545163Z Image: ubuntu-26.04
+deploy	Set up job	2026-12-10T21:07:16.3545776Z Version: 20261207.23.1
+deploy	Set up job	2026-12-10T21:07:16.3546879Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261207.23/images/ubuntu/Ubuntu2604-Readme.md
+deploy	Set up job	2026-12-10T21:07:16.3548717Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261207.23
+deploy	Set up job	2026-12-10T21:07:16.3549758Z ##[endgroup]
+deploy	Set up job	2026-12-10T21:07:16.3551060Z ##[group]GITHUB_TOKEN Permissions
+deploy	Set up job	2026-12-10T21:07:16.3553235Z Metadata: read
+deploy	Set up job	2026-12-10T21:07:16.3553877Z Pages: write
+deploy	Set up job	2026-12-10T21:07:16.3554786Z ##[endgroup]
+deploy	Set up job	2026-12-10T21:07:16.3556898Z Secret source: Actions
+deploy	Set up job	2026-12-10T21:07:16.3558025Z Cache mode: write
+deploy	Set up job	2026-12-10T21:07:16.3559118Z Prepare workflow directory
+deploy	Set up job	2026-12-10T21:07:16.3905747Z Prepare all required actions
+deploy	Set up job	2026-12-10T21:07:16.3979759Z Getting action download info
+deploy	Set up job	2026-12-10T21:07:16.8069660Z Download action repository 'actions/deploy-pages@v4' (SHA:d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e)
+deploy	Set up job	2026-12-10T21:07:17.2090541Z Complete job name: deploy
+deploy	Publish site	﻿2026-12-10T21:07:17.3004635Z ##[group]Run actions/deploy-pages@v4
+deploy	Publish site	2026-12-10T21:07:17.3005597Z with:
+deploy	Publish site	2026-12-10T21:07:17.3009531Z   token: ***
+deploy	Publish site	2026-12-10T21:07:17.3009977Z   timeout: 600000
+deploy	Publish site	2026-12-10T21:07:17.3010599Z   error_count: 10
+deploy	Publish site	2026-12-10T21:07:17.3011179Z   reporting_interval: 5000
+deploy	Publish site	2026-12-10T21:07:17.3011731Z   artifact_name: github-pages
+deploy	Publish site	2026-12-10T21:07:17.3012249Z   preview: false
+deploy	Publish site	2026-12-10T21:07:17.3012952Z ##[endgroup]
+deploy	Publish site	2026-12-10T21:07:17.7126312Z (node:2773) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+deploy	Publish site	2026-12-10T21:07:17.7127896Z (Use `node --trace-deprecation ...` to show where the warning was created)
+deploy	Publish site	2026-12-10T21:07:17.9727514Z Fetching artifact metadata for "github-pages" in this workflow run
+deploy	Publish site	2026-12-10T21:07:18.2534386Z Found 1 artifact(s)
+deploy	Publish site	2026-12-10T21:07:18.2618643Z Creating Pages deployment with payload:
+deploy	Publish site	2026-12-10T21:07:18.2620037Z {
+deploy	Publish site	2026-12-10T21:07:18.2621505Z 	"artifact_id": 16456212813,
+deploy	Publish site	2026-12-10T21:07:18.2623241Z 	"pages_build_version": "9bb25d22eac72ecb4a40bd6991347960d487393b",
+deploy	Publish site	2026-12-10T21:07:18.2771483Z 	"oidc_token": "***"
+deploy	Publish site	2026-12-10T21:07:18.2772698Z }
+deploy	Publish site	2026-12-10T21:07:18.8110813Z Created deployment for 9bb25d22eac72ecb4a40bd6991347960d487393b, ID: 9bb25d22eac72ecb4a40bd6991347960d487393b
+deploy	Publish site	2026-12-10T21:07:23.8121568Z Getting Pages deployment status...
+deploy	Publish site	2026-12-10T21:07:23.9945790Z Reported success!
+deploy	Complete job	﻿2026-12-10T21:07:24.0284299Z Evaluate and set environment url
+deploy	Complete job	2026-12-10T21:07:24.0288485Z Evaluated environment url: https://namil27.github.io/style-guide-project/
+deploy	Complete job	2026-12-10T21:07:24.0289547Z Cleaning up orphan processes
+deploy	Complete job	2026-12-10T21:07:24.0697861Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/deploy-pages@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
